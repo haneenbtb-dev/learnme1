@@ -1,0 +1,236 @@
+[debug] [2026-08-16T22:32:56.638Z] ----------------------------------------------------------------------
+[debug] [2026-08-16T22:32:56.640Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Haneen\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-08-16T22:32:56.640Z] CLI Version:   15.27.0
+[debug] [2026-08-16T22:32:56.640Z] Platform:      win32
+[debug] [2026-08-16T22:32:56.640Z] Node Version:  v24.19.0
+[debug] [2026-08-16T22:32:56.640Z] Detected Agent: antigravity
+[debug] [2026-08-16T22:32:56.640Z] Time:          Mon Aug 17 2026 01:32:56 GMT+0300 (التوقيت العربي الرسمي)
+[debug] [2026-08-16T22:32:56.640Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-08-16T22:32:57.463Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-08-16T22:32:57.463Z] > authorizing via signed-in user (hneenx53@gmail.com)
+[debug] [2026-08-16T22:32:57.463Z] [iam] checking project learnme-93f21 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-08-16T22:32:57.471Z] No OAuth tokens found
+[debug] [2026-08-16T22:32:57.471Z] No OAuth tokens found
+[debug] [2026-08-16T22:32:57.472Z] > refreshing access token with scopes: []
+[debug] [2026-08-16T22:32:57.473Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-08-16T22:32:57.473Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-16T22:32:57.898Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-08-16T22:32:57.898Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-16T22:32:57.904Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions [none]
+[debug] [2026-08-16T22:32:57.904Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions  x-goog-user-project=learnme-93f21
+[debug] [2026-08-16T22:32:57.904Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-08-16T22:32:58.297Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions 200
+[debug] [2026-08-16T22:32:58.297Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-08-16T22:32:58.298Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:32:58.298Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:32:58.298Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21 [none]
+[debug] [2026-08-16T22:32:58.886Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21 200
+[debug] [2026-08-16T22:32:58.886Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21 {"projectId":"learnme-93f21","projectNumber":"262138773422","displayName":"LearnMe","name":"projects/learnme-93f21","resources":{"hostingSite":"learnme-93f21"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_aa818c0d-1ad9-41ae-8e3b-989b6e576340"}
+[debug] [2026-08-16T22:33:00.632Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:00.632Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:00.632Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites pageToken=&pageSize=10
+[debug] [2026-08-16T22:33:02.716Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites 200
+[debug] [2026-08-16T22:33:02.716Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites {"sites":[{"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2026-08-16T22:33:02.716Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:02.716Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:02.716Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites 
+[debug] [2026-08-16T22:33:03.840Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites 200
+[debug] [2026-08-16T22:33:03.840Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites {"sites":[{"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2026-08-16T22:33:03.840Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:03.840Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:03.840Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21/webApps/-/config [none]
+[debug] [2026-08-16T22:33:04.927Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21/webApps/-/config 200
+[debug] [2026-08-16T22:33:04.928Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21/webApps/-/config {"projectId":"learnme-93f21","appId":"1:262138773422:web:60dfb7adf21fa7d7cc923f","storageBucket":"learnme-93f21.firebasestorage.app","apiKey":"AIzaSyDCh0qdUKAqHh3xX1MMx4Z4-ECnb-emfj0","authDomain":"learnme-93f21.firebaseapp.com","messagingSenderId":"262138773422","measurementId":"G-44NB5WHV1P","projectNumber":"262138773422","version":"2"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 16.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2026-08-16T22:33:09.290Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:09.290Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:09.290Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 [none]
+[debug] [2026-08-16T22:33:10.994Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 200
+[debug] [2026-08-16T22:33:10.994Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 {"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}
+[info] ▲ Next.js 16.3.1 (Turbopack)
+
+[info] - Environments: .env.local, .env
+
+[info] ✓ Running next.config.ts took 24ms
+
+[info] 
+
+[info]   Creating an optimized production build ...
+
+[info] ✓ Compiled successfully in 385ms
+
+[info]   Running TypeScript ...
+
+[info]   Finished TypeScript in 1892ms ...
+
+[info]   Collecting page data using 7 workers ...
+
+[info]   Generating static pages using 7 workers (0/5) ...
+
+[info]   Generating static pages using 7 workers (1/5) 
+
+[info]   Generating static pages using 7 workers (2/5) 
+
+[info]   Generating static pages using 7 workers (3/5) 
+
+[info] ✓ Generating static pages using 7 workers (5/5) in 548ms
+
+[info]   Finalizing page optimization ...
+
+[info] 
+
+[info] Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/questions
+├ ƒ /api/quiz/result/[id]
+└ ƒ /api/quiz/submit
+
+
+[info] 
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+[info] Building a Cloud Function to run this application. This is needed due to:
+[info]  • non-static component /api/questions/route
+[info]  • non-static component /api/quiz/result/[id]/route
+[info]  • non-static component /api/quiz/submit/route
+[info] 
+[debug] [2026-08-16T22:33:26.148Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:26.148Z] Checked if tokens are valid: true, expires at: 1786923176898
+[debug] [2026-08-16T22:33:26.148Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 [none]
+[debug] [2026-08-16T22:33:27.862Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 200
+[debug] [2026-08-16T22:33:27.862Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 {"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}
+[debug] [2026-08-16T22:33:28.689Z] Error: EPERM: operation not permitted, symlink 'C:\Users\Haneen\Documents\test\node_modules\@prisma\client' -> 'C:\Users\Haneen\Documents\test\.firebase\learnme-93f21\functions\.next\node_modules\@prisma\client-2c3a283f134fdcb6'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2026-08-16T22:36:24.802Z] ----------------------------------------------------------------------
+[debug] [2026-08-16T22:36:24.804Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Haneen\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2026-08-16T22:36:24.804Z] CLI Version:   15.27.0
+[debug] [2026-08-16T22:36:24.804Z] Platform:      win32
+[debug] [2026-08-16T22:36:24.804Z] Node Version:  v24.19.0
+[debug] [2026-08-16T22:36:24.804Z] Detected Agent: unknown
+[debug] [2026-08-16T22:36:24.804Z] Time:          Mon Aug 17 2026 01:36:24 GMT+0300 (التوقيت العربي الرسمي)
+[debug] [2026-08-16T22:36:24.804Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-08-16T22:36:25.581Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-08-16T22:36:25.581Z] > authorizing via signed-in user (hneenx53@gmail.com)
+[debug] [2026-08-16T22:36:25.581Z] [iam] checking project learnme-93f21 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-08-16T22:36:25.588Z] No OAuth tokens found
+[debug] [2026-08-16T22:36:25.589Z] No OAuth tokens found
+[debug] [2026-08-16T22:36:25.589Z] > refreshing access token with scopes: []
+[debug] [2026-08-16T22:36:25.590Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-08-16T22:36:25.590Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-16T22:36:25.989Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-08-16T22:36:25.989Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-08-16T22:36:25.995Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions [none]
+[debug] [2026-08-16T22:36:25.995Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions  x-goog-user-project=learnme-93f21
+[debug] [2026-08-16T22:36:25.995Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-08-16T22:36:26.467Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions 200
+[debug] [2026-08-16T22:36:26.467Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/learnme-93f21:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-08-16T22:36:26.467Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:26.468Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:26.468Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21 [none]
+[debug] [2026-08-16T22:36:27.032Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21 200
+[debug] [2026-08-16T22:36:27.032Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21 {"projectId":"learnme-93f21","projectNumber":"262138773422","displayName":"LearnMe","name":"projects/learnme-93f21","resources":{"hostingSite":"learnme-93f21"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_aa818c0d-1ad9-41ae-8e3b-989b6e576340"}
+[debug] [2026-08-16T22:36:28.615Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:28.615Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:28.615Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites pageToken=&pageSize=10
+[debug] [2026-08-16T22:36:30.638Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites 200
+[debug] [2026-08-16T22:36:30.638Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites {"sites":[{"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2026-08-16T22:36:30.638Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:30.638Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:30.638Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites 
+[debug] [2026-08-16T22:36:31.895Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites 200
+[debug] [2026-08-16T22:36:31.895Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites {"sites":[{"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}]}
+[debug] [2026-08-16T22:36:31.895Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:31.895Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:31.895Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21/webApps/-/config [none]
+[debug] [2026-08-16T22:36:32.909Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21/webApps/-/config 200
+[debug] [2026-08-16T22:36:32.909Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/learnme-93f21/webApps/-/config {"projectId":"learnme-93f21","appId":"1:262138773422:web:60dfb7adf21fa7d7cc923f","storageBucket":"learnme-93f21.firebasestorage.app","apiKey":"AIzaSyDCh0qdUKAqHh3xX1MMx4Z4-ECnb-emfj0","authDomain":"learnme-93f21.firebaseapp.com","messagingSenderId":"262138773422","measurementId":"G-44NB5WHV1P","projectNumber":"262138773422","version":"2"}
+[info] 
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 16.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[debug] [2026-08-16T22:36:36.893Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:36.893Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:36.893Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 [none]
+[debug] [2026-08-16T22:36:38.618Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 200
+[debug] [2026-08-16T22:36:38.618Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 {"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}
+[info] ▲ Next.js 16.3.1 (Turbopack)
+
+[info] - Environments: .env.local, .env
+
+[info] ✓ Running next.config.ts took 20ms
+
+[info] 
+
+[info]   Creating an optimized production build ...
+
+[info] ✓ Compiled successfully in 743ms
+
+[info]   Running TypeScript ...
+
+[info]   Finished TypeScript in 1706ms ...
+
+[info]   Collecting page data using 7 workers ...
+
+[info]   Generating static pages using 7 workers (0/5) ...
+
+[info]   Generating static pages using 7 workers (1/5) 
+
+[info]   Generating static pages using 7 workers (2/5) 
+
+[info]   Generating static pages using 7 workers (3/5) 
+
+[info] ✓ Generating static pages using 7 workers (5/5) in 509ms
+
+[info]   Finalizing page optimization ...
+
+[info] 
+
+[info] Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/questions
+├ ƒ /api/quiz/result/[id]
+└ ƒ /api/quiz/submit
+
+
+[info] 
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+
+[info] Building a Cloud Function to run this application. This is needed due to:
+[info]  • non-static component /api/questions/route
+[info]  • non-static component /api/quiz/result/[id]/route
+[info]  • non-static component /api/quiz/submit/route
+[info] 
+[debug] [2026-08-16T22:36:48.083Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:48.083Z] Checked if tokens are valid: true, expires at: 1786923384989
+[debug] [2026-08-16T22:36:48.083Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 [none]
+[debug] [2026-08-16T22:36:49.807Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 200
+[debug] [2026-08-16T22:36:49.807Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/learnme-93f21/sites/learnme-93f21 {"name":"projects/learnme-93f21/sites/learnme-93f21","defaultUrl":"https://learnme-93f21.web.app","type":"DEFAULT_SITE"}
+[debug] [2026-08-16T22:36:50.436Z] Error: EPERM: operation not permitted, symlink 'C:\Users\Haneen\Documents\test\node_modules\@prisma\client' -> 'C:\Users\Haneen\Documents\test\.firebase\learnme-93f21\functions\.next\node_modules\@prisma\client-2c3a283f134fdcb6'
+[error] 
+[error] Error: An unexpected error has occurred.

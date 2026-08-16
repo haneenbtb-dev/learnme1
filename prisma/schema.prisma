@@ -1,0 +1,65 @@
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String        @id @default(cuid())
+  name      String
+  email     String?
+  password  String?
+  isGuest   Boolean       @default(false)
+  createdAt DateTime      @default(now())
+  attempts  QuizAttempt[]
+  analyses  AIAnalysis[]
+}
+
+model QuizQuestion {
+  id              String       @id @default(cuid())
+  question        String
+  options         String // JSON array of options: [{ id, text, style }]
+  category        String
+  scoringMetadata String? // JSON metadata
+  answers         QuizAnswer[]
+}
+
+model QuizAttempt {
+  id          String       @id @default(cuid())
+  userId      String
+  startedAt   DateTime     @default(now())
+  completedAt DateTime?
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  answers     QuizAnswer[]
+  analyses    AIAnalysis[]
+}
+
+model QuizAnswer {
+  id             String       @id @default(cuid())
+  attemptId      String
+  questionId     String
+  selectedAnswer String // Stored option ID or JSON representation
+  attempt        QuizAttempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question       QuizQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+}
+
+model AIAnalysis {
+  id                 String      @id @default(cuid())
+  userId             String
+  attemptId          String
+  primaryStyle       String
+  confidenceScore    Float
+  secondaryStyles    String // JSON representation of style breakdown
+  strengths          String // JSON array of strengths
+  weaknesses         String // JSON array of weaknesses / pitfalls
+  recommendedMethods String // JSON array of recommendations
+  methodsToAvoid     String // JSON array of practices to avoid
+  studySessionPlan   String // JSON or text of study session plan
+  explanation        String // Text explanation from AI
+  createdAt          DateTime    @default(now())
+  user               User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  attempt            QuizAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+}

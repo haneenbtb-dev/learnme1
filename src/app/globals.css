@@ -1,0 +1,285 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-arabic: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-latin: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-arabic);
+    direction: rtl;
+    background-color: #0b132b;
+    color: #f8fafc;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom modern SaaS background gradient (Dark Mode default) */
+.bg-mesh-pattern {
+  background: 
+    radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(6, 182, 212, 0.1) 0%, transparent 45%),
+    #0b132b;
+}
+
+/* Glassmorphism cards */
+.glass-card {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-card-hover:hover {
+  background: rgba(30, 41, 59, 0.85);
+  border-color: rgba(56, 189, 248, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -10px rgba(14, 165, 233, 0.15);
+}
+
+/* AI Glow badge */
+.ai-glow {
+  box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.35);
+}
+
+/* Custom scrollbars (Dark Mode) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b132b;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* ==========================================================================
+   LIGHT MODE THEME OVERRIDES
+   ========================================================================== */
+html[data-theme="light"],
+html.light {
+  color-scheme: light;
+}
+
+html[data-theme="light"] body,
+html.light body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html[data-theme="light"] .bg-mesh-pattern,
+html.light .bg-mesh-pattern {
+  background: 
+    radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.07) 0%, transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(6, 182, 212, 0.06) 0%, transparent 45%),
+    #f8fafc;
+}
+
+/* Header & Footer in Light Mode */
+html[data-theme="light"] header.header-container,
+html.light header.header-container {
+  background-color: rgba(255, 255, 255, 0.85);
+  border-color: #e2e8f0;
+}
+
+html[data-theme="light"] footer.footer-container,
+html.light footer.footer-container {
+  background-color: rgba(248, 250, 252, 0.8);
+  border-color: #e2e8f0;
+}
+
+html[data-theme="light"] .footer-text,
+html.light .footer-text,
+html[data-theme="light"] .footer-subtext,
+html.light .footer-subtext {
+  color: #64748b !important;
+}
+
+html[data-theme="light"] .brand-title,
+html.light .brand-title {
+  color: #0f172a !important;
+}
+
+html[data-theme="light"] .brand-subtitle,
+html.light .brand-subtitle {
+  color: #64748b !important;
+}
+
+html[data-theme="light"] .status-pill,
+html.light .status-pill {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #334155 !important;
+}
+
+html[data-theme="light"] .theme-toggle-btn,
+html.light .theme-toggle-btn {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #334155 !important;
+}
+html[data-theme="light"] .theme-toggle-btn:hover,
+html.light .theme-toggle-btn:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Cards in Light Mode */
+html[data-theme="light"] .glass-card,
+html.light .glass-card {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.02) !important;
+}
+
+html[data-theme="light"] .glass-card-hover:hover,
+html.light .glass-card-hover:hover {
+  background: #ffffff !important;
+  border-color: #38bdf8 !important;
+  box-shadow: 0 12px 28px -6px rgba(14, 165, 233, 0.15) !important;
+}
+
+/* Typography Hierarchy in Light Mode */
+html[data-theme="light"] h1.text-white,
+html.light h1.text-white,
+html[data-theme="light"] h2.text-white,
+html.light h2.text-white,
+html[data-theme="light"] h3.text-white,
+html.light h3.text-white,
+html[data-theme="light"] h4.text-white,
+html.light h4.text-white,
+html[data-theme="light"] .text-slate-100:not(button.bg-gradient-to-r *):not(button.bg-gradient-to-r),
+html.light .text-slate-100:not(button.bg-gradient-to-r *):not(button.bg-gradient-to-r) {
+  color: #0f172a !important;
+}
+
+html[data-theme="light"] .text-slate-200,
+html.light .text-slate-200 {
+  color: #1e293b !important;
+}
+
+html[data-theme="light"] .text-slate-300,
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+
+html[data-theme="light"] .text-slate-400,
+html.light .text-slate-400 {
+  color: #64748b !important;
+}
+
+/* Input Fields in Light Mode */
+html[data-theme="light"] input[type="text"],
+html.light input[type="text"] {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+html[data-theme="light"] input[type="text"]::placeholder,
+html.light input[type="text"]::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* Quiz Option Cards in Light Mode */
+html[data-theme="light"] button.bg-slate-900\/60,
+html.light button.bg-slate-900\/60 {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+  color: #334155 !important;
+}
+html[data-theme="light"] button.bg-slate-900\/60:hover,
+html.light button.bg-slate-900\/60:hover {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="light"] .bg-cyan-950\/40,
+html.light .bg-cyan-950\/40 {
+  background-color: #f0f9ff !important;
+  border-color: #0284c7 !important;
+}
+
+html[data-theme="light"] .ring-cyan-500,
+html.light .ring-cyan-500 {
+  --tw-ring-color: #0284c7 !important;
+}
+
+html[data-theme="light"] .bg-slate-800,
+html.light .bg-slate-800 {
+  background-color: #e2e8f0 !important;
+  border-color: #cbd5e1 !important;
+  color: #334155 !important;
+}
+
+html[data-theme="light"] .bg-slate-900\/60,
+html.light .bg-slate-900\/60,
+html[data-theme="light"] .bg-slate-900\/70,
+html.light .bg-slate-900\/70,
+html[data-theme="light"] .bg-slate-900\/80,
+html.light .bg-slate-900\/80,
+html[data-theme="light"] .bg-slate-900\/90,
+html.light .bg-slate-900\/90 {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* AI Insight Card in Light Mode */
+html[data-theme="light"] .border-cyan-500\/20.bg-gradient-to-b,
+html.light .border-cyan-500\/20.bg-gradient-to-b {
+  background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%) !important;
+  border-color: #bae6fd !important;
+}
+
+html[data-theme="light"] .bg-slate-900\/40,
+html.light .bg-slate-900\/40 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: #bae6fd !important;
+  color: #0f172a !important;
+}
+
+/* Buttons in Light Mode */
+html[data-theme="light"] button.bg-slate-900\/80,
+html.light button.bg-slate-900\/80,
+html[data-theme="light"] button.bg-slate-900,
+html.light button.bg-slate-900 {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #334155 !important;
+}
+html[data-theme="light"] button.bg-slate-900\/80:hover,
+html.light button.bg-slate-900\/80:hover,
+html[data-theme="light"] button.bg-slate-900:hover,
+html.light button.bg-slate-900:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Tabs in Light Mode */
+html[data-theme="light"] .border-slate-800,
+html.light .border-slate-800 {
+  border-color: #e2e8f0 !important;
+}
+
+/* Scrollbars in Light Mode */
+html[data-theme="light"] ::-webkit-scrollbar-track,
+html.light ::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+html[data-theme="light"] ::-webkit-scrollbar-thumb,
+html.light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+html[data-theme="light"] ::-webkit-scrollbar-thumb:hover,
+html.light ::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
